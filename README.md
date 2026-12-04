@@ -20,6 +20,12 @@ Version 2.8 for Windows 10 and 11, about 2 MB.
 
 It also has light and dark modes and three languages: English, French and Persian. Your notes stay on your PC, with a backup copy every day for two weeks. Nothing is deleted unless you delete it.
 
+## Screenshots
+
+<img src="screenshots/1-panel.png" width="320" alt="Note Tuned side panel">
+
+The side panel opens when you move the mouse to it and hides again when you move away. Every note saves itself.
+
 ## How to install
 1. Download [Note-Tuned-Setup.zip](download/Note-Tuned-Setup.zip) and open it.
 2. Run **Install Note Tuned** and click **Yes** once.
